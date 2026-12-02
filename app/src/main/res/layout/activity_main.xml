@@ -8,10 +8,13 @@
     tools:context=".MainActivity">
 
 
+
     <TextView
         android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_weight="1"
-        android:text="Hello GitHub!" />
+        android:text="Hello GitHub! My name is Noa"
+        android:textSize="24sp" />
+
 </LinearLayout>
